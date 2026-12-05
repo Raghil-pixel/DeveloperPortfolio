@@ -1,0 +1,30 @@
+total 4
+drwxr-x--- 1 raghil_9351 raghil_9351 4096 Dec  5 14:22 .
+drwxr-xr-x 1 root        root        4096 Dec  5 13:16 ..
+-rw------- 1 raghil_9351 raghil_9351  905 Dec  5 14:02 .bash_history
+-rw-r--r-- 1 raghil_9351 raghil_9351  220 Dec  5 13:16 .bash_logout
+-rw-r--r-- 1 raghil_9351 raghil_9351 3771 Dec  5 13:16 .bashrc
+-rw-r--r-- 1 raghil_9351 raghil_9351   57 Dec  5 13:39 .gitconfig
+drwxr-xr-x 1 raghil_9351 raghil_9351 4096 Dec  5 13:16 .landscape
+drwx------ 1 raghil_9351 raghil_9351 4096 Dec  5 14:22 .local
+-rw-r--r-- 1 raghil_9351 raghil_9351    0 Dec  5 13:16 .motd_shown
+-rw-r--r-- 1 raghil_9351 raghil_9351  807 Dec  5 13:16 .profile
+drwxr-xr-x 1 raghil_9351 raghil_9351 4096 Dec  5 14:15 DeveloperPortfolio
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0   8952   328 ?        Ssl  14:02   0:00 /init
+root         7  0.0  0.0   8952   228 tty1     Ss   14:02   0:00 /init
+raghil_+     8  0.0  0.0  14300  3960 tty1     S    14:02   0:00 -bash
+raghil_+   258 16.6  0.0  15192  2688 tty1     R    14:27   0:00 ps aux
+raghil_+   259 20.0  0.0  24336  4104 tty1     S    14:27   0:00 head -10
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          237G   91G  146G  39% /
+none            237G   91G  146G  39% /dev
+none            237G   91G  146G  39% /run
+none            237G   91G  146G  39% /run/lock
+none            237G   91G  146G  39% /run/shm
+none            237G   91G  146G  39% /run/user
+tmpfs           237G   91G  146G  39% /sys/fs/cgroup
+C:\             237G   91G  146G  39% /mnt/c
+               total        used        free      shared  buff/cache   available
+Mem:           7.9Gi       5.9Gi       2.1Gi        17Mi       223Mi       2.1Gi
+Swap:           24Gi       370Mi        23Gi
