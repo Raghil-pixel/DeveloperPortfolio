@@ -6,7 +6,7 @@
 | CPU Cores | <number> |
 | Total RAM | <value> |
 | Available RAM | <value> |
-| Primary Storage | <size> <SSD/HDD> |
+| Primary Storage | 256 GB SSD |
 | Operating System | <name and version> |
 | Kernel Version | <from uname> |
 
@@ -38,4 +38,3 @@ Read the remainders from bottom to top: **75 = 1001011₂**
 ### Why computers use binary
 
 Computers use binary because electronic switches—like transistors—work best with just two clear states: on (1) and off (0).
-
