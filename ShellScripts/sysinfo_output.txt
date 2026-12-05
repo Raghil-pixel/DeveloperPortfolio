@@ -1,0 +1,17 @@
+==============================================
+Name: Raghil Kumar | Roll No: 2601060025 | Date: Sat Dec  5 14:39:45 UTC 2026
+==============================================
+
+--- CPU ---
+Model: Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+Logical CPUs: 4
+
+--- Memory ---
+Total: 7.9Gi | Used: 6.4Gi
+
+--- Top 3 Processes by CPU ---
+100% CPU - head
+33.3% CPU - awk
+25.0% CPU - ps
+
+Report generated successfully.
